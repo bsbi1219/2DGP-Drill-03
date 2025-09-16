@@ -54,6 +54,17 @@ def move_circle():
 
 def move_triangle():
     print("MOVING TRIANGLE")
+    for i in range(0, 51):
+        x = 50 + 350 / 50 * i
+        y = 50 + 500 / 50 * i
+        draw_boy(x, y)
+    for i in range(0, 51):
+        x = 400 + 350 / 50 * i
+        y = 550 - 500 / 50 * i
+        draw_boy(x, y)
+    for i in range(0, 51):
+        x = 750 - 700 / 50 * i
+        draw_boy(x, 50)
     pass
 
 
