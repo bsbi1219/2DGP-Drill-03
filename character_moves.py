@@ -4,6 +4,7 @@ open_canvas()
 
 boy = load_image('character.png')
 
+
 def move_top():
     print('Moving top')
     for x in range(50, 750, 5):
